@@ -10,6 +10,11 @@ The objective was to develop practical skills in system
 administration, centralized user management, network
 services, access control and technical troubleshooting.
 
+## Infrastructure Architecture
+
+<img width="774" height="540" alt="infrastructure-topology" src="https://github.com/user-attachments/assets/8b5c3378-ad22-4a1f-bef9-4838e718c3d4" />
+
+
 ## Technologies Used
 
 - Windows Server 2022
