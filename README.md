@@ -163,6 +163,13 @@ Access control was tested using departmental domain user accounts.
 - Infrastructure Documentation
 
 ## Author
+## Full Project Documentation
+
+The complete technical report includes detailed
+infrastructure configuration, implementation,
+screenshots, troubleshooting and verification results.
+
+[View Full Project Report (PDF)](documentation/windows-server-project-report.pdf)
 
 **Abdul Khaliq**
 
